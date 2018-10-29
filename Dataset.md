@@ -17,3 +17,9 @@ udacity-driving-readerで、CSVやTensorFlowを読み込んだり、書き出し
 ## Legacy Data
 
 Udacityのすべてのトレントリリースは、AcademicTorrentsの関連ページでご覧いただけます。 これらのリリースは古く、トレーニングには適していない問題がありますが、多くは有用です。 レガシーリリースをさらに進めていく予定ですが、あらかじめチェックしていない場合は参考にしてください。
+
+### Driving Data
+
+### Isolated and Trimmed Driving Data
+
+[Auro Robotics]http://www.auro.ai/()の助けを借りて、圧縮、および選択録音して、現在はかなり小さいデータセットが用意されています。
